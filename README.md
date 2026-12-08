@@ -33,4 +33,4 @@
 ## Elsewhere
 
 - GitHub: [@bilidoger-nicetomeetyou](https://github.com/bilidoger-nicetomeetyou)
-- 五个项目的完整索引见下方 pinned repositories。
+- 五个项目的完整索引见上方表格；也可以在主页将它们 Pin 到顶部。
