@@ -1,9 +1,15 @@
-# Hi, I'm bilidoger-nicetomeetyou 👋
+# Hi, I'm Bilidoger 👋
 
 > Building offline-first, on-device AI applications for Android and Linux.
 
 我关注**完全离线、隐私优先的端侧 AI**：语音识别、语音合成、本地大语言模型，
 以及把这些能力真正做成可日常使用的移动端与桌面端应用。
+
+## Currently
+
+- Building **wrone**, an offline Ubuntu voice input method.
+- Exploring on-device speech recognition and local LLM conversation in **naoacrtoc**.
+- Making offline English learning practical in **Eama**.
 
 ## Featured projects
 
